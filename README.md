@@ -1,5 +1,7 @@
 # Explore India — Discover the Beauty of India
 
+**Live Demo:** [anshuman892494.github.io/Explore-India](https://anshuman892494.github.io/Explore-India/)
+
 A modern, responsive Indian tourism discovery website built **purely with HTML5, CSS3, and Vanilla JavaScript** — no frameworks, no backend, no database, and no build step required. Open `index.html` directly in any browser to explore.
 
 ## Highlights
