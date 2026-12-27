@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore India — a simple, clean guide to incredible destinations, culture, heritage, and natural beauty across India.">
+  <title>Explore India — Discover the Beauty of India</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-mark.svg">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header / Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Explore India home">
+        <img src="assets/icons/logo-mark.svg" alt="" class="brand__logo" width="32" height="32">
+        <span class="brand__name">Explore India</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <a href="#destinations" class="nav-link">Destinations</a>
+        <a href="#popular" class="nav-link">Popular</a>
+        <a href="#states" class="nav-link">States</a>
+        <a href="#experiences" class="nav-link">Experiences</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#travel-info" class="nav-link">Travel Info</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero banner -->
+    <section class="hero" id="home" aria-label="Welcome to Explore India">
+      <div class="hero__media" aria-hidden="true">
+        <div class="hero__slides" id="hero-slides">
+          <img
+            id="hero-bg-image"
+            class="hero__slide is-active"
+            src="assets/images/placeholder-india.svg"
+            alt="Sunrise landscape over Indian Himalayan lake and mountain peaks"
+            fetchpriority="high"
+            referrerpolicy="no-referrer"
+          >
+        </div>
+        <div class="hero__overlay"></div>
+      </div>
+
+      <button type="button" class="hero-nav hero-nav--prev" id="hero-prev-btn" aria-label="Previous banner photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <button type="button" class="hero-nav hero-nav--next" id="hero-next-btn" aria-label="Next banner photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Explore India</h1>
+          <p class="hero__subtitle">
+            Discover Incredible Places, Culture, Heritage &amp; Natural Beauty.
+          </p>
+
+          <form class="hero-search" id="hero-search-form" role="search" aria-label="Search destinations">
+            <label for="hero-search-input" class="sr-only">Search tourist destinations, states, or categories</label>
+            <input
+              type="search"
+              id="hero-search-input"
+              class="hero-search__input"
+              placeholder="Search places, states, or categories..."
+              autocomplete="off"
+            >
+            <button type="submit" class="btn btn--accent hero-search__btn">Search</button>
+          </form>
+
+          <div class="hero__actions">
+            <a href="#destinations" class="btn btn--light">Explore Destinations</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__footer">
+        <div class="hero__dots" id="hero-dots" aria-label="Banner slideshow controls"></div>
+        <span class="hero__slide-label" id="hero-slide-label" aria-live="polite">Pangong Tso, Ladakh</span>
+      </div>
+    </section>
+
+    <!-- Quick stats -->
+    <section class="stats-strip" aria-label="Explore India overview highlights">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-item__value">28</span>
+            <span class="stat-item__label">States</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">8</span>
+            <span class="stat-item__label">Union Territories</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">100+</span>
+            <span class="stat-item__label">Tourist Destinations</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">6</span>
+            <span class="stat-item__label">Major Travel Experiences</span>
+          </div>
+        </div>
+        <p class="stats-note">Overview highlights shown as website content, not official live data.</p>
+      </div>
+    </section>
+
+    <!-- Popular destinations -->
+    <section class="section" id="popular">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2 class="section-title">Popular Destinations</h2>
+          <p class="section-subtitle">
+            Six traveler-favorite regions known for valleys, beaches, palaces, mountains, and rainforests.
+          </p>
+        </div>
+        <div class="popular-grid" id="popular-grid"></div>
+      </div>
+    </section>
+
+    <!-- All destinations -->
+    <section class="section section--tinted" id="destinations">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2 class="section-title">Explore Destinations</h2>
+          <p class="section-subtitle">
+            Browse 50 famous places across India. Click any card to view full details, nearby attractions, food, and map links.
+          </p>
+        </div>
+
+        <div class="explorer-controls" role="region" aria-label="Destination filters and search">
+          <div class="explorer-search-row">
+            <div class="explorer-search-box">
+              <svg class="explorer-search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="explorer-search" class="sr-only">Filter destinations by name, city, state, or category</label>
+              <input
+                type="search"
+                id="explorer-search"
+                class="explorer-search-box__input"
+                placeholder="Search by place, state, city, or category..."
+                autocomplete="off"
+              >
+              <button type="button" id="search-clear-btn" class="explorer-search-box__clear" aria-label="Clear search" hidden>&times;</button>
+            </div>
+
+            <div class="explorer-meta">
+              <span class="result-count" id="result-count" aria-live="polite"></span>
+              <span class="active-filter-chip" id="state-filter-chip" hidden>
+                <span id="state-filter-label"></span>
+                <button type="button" id="clear-state-filter" aria-label="Remove state filter">&times;</button>
+              </span>
+              <button type="button" class="text-btn" id="reset-all-filters">Reset all</button>
+            </div>
+          </div>
+
+          <div class="region-tabs" id="region-tabs" role="tablist" aria-label="Regions of India"></div>
+          <div class="category-strip" id="category-pills" role="group" aria-label="Destination categories"></div>
+        </div>
+
+        <div id="destinations-output"></div>
+      </div>
+    </section>
+
+    <!-- States & UTs -->
+    <section class="section" id="states">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2 class="section-title">Indian States Explorer</h2>
+          <p class="section-subtitle">
+            Pick a state or union territory to see its featured destinations.
+          </p>
+        </div>
+
+        <div class="states-toggle-wrap">
+          <div class="segmented-toggle" role="tablist" aria-label="Filter states and union territories">
+            <button type="button" class="segmented-toggle__btn is-active" data-states-tab="all" role="tab" aria-selected="true">All (36)</button>
+            <button type="button" class="segmented-toggle__btn" data-states-tab="state" role="tab" aria-selected="false">States (28)</button>
+            <button type="button" class="segmented-toggle__btn" data-states-tab="ut" role="tab" aria-selected="false">UTs (8)</button>
+          </div>
+        </div>
+
+        <div class="states-grid" id="states-grid" aria-label="Indian states and union territories"></div>
+        <div class="states-results-panel" id="states-results-panel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Travel experiences -->
+    <section class="section section--tinted" id="experiences">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2 class="section-title">Travel Experiences</h2>
+          <p class="section-subtitle">
+            Choose a travel style to filter matching destinations across India.
+          </p>
+        </div>
+        <div class="experiences-grid" id="experiences-grid"></div>
+      </div>
+    </section>
+
+    <!-- Photo gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2 class="section-title">Photo Gallery</h2>
+          <p class="section-subtitle">
+            Monuments, mountains, beaches, temples, waterfalls, lakes, festivals, and Indian culture. Click any photo to view full screen.
+          </p>
+        </div>
+        <div class="gallery-filters" id="gallery-filters" role="group" aria-label="Filter gallery photos"></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Travel tips -->
+    <section class="section section--tinted" id="travel-info">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2 class="section-title">Travel Information</h2>
+          <p class="section-subtitle">
+            Simple, practical tips to help you plan a smooth and respectful journey.
+          </p>
+        </div>
+        <div class="info-grid" id="info-grid"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <h2 class="section-title">Discover the Incredible India</h2>
+            <p>
+              From the high Himalayan passes of Ladakh and Sikkim to the palm-lined beaches of Goa, Kerala, and the Andaman Islands, India brings remarkable geographical variety into one unforgettable country.
+            </p>
+            <p>
+              Its heritage spans centuries — sandstone forts in Rajasthan, carved temples in Odisha and Tamil Nadu, peaceful stupas in Sanchi and Bodh Gaya, living root bridges in Meghalaya, and lively festivals celebrated across every season.
+            </p>
+            <p>
+              <strong>Explore India</strong> is a clean, simple travel guide built to help visitors browse places by region, state, or interest without distractions.
+            </p>
+          </div>
+
+          <div class="about-visuals">
+            <figure class="about-photo">
+              <img
+                id="about-img-1"
+                src="assets/images/placeholder-india.svg"
+                alt="Historic Amber Fort sandstone architecture overlooking water in Jaipur"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <figcaption>Amber Fort, Rajasthan</figcaption>
+            </figure>
+            <figure class="about-photo">
+              <img
+                id="about-img-2"
+                src="assets/images/placeholder-india.svg"
+                alt="Tranquil palm-lined backwaters of Kumarakom in Kerala"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <figcaption>Kumarakom Backwaters, Kerala</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand" aria-label="Explore India home">
+            <img src="assets/icons/logo-mark.svg" alt="" class="brand__logo" width="32" height="32">
+            <span class="brand__name">Explore India</span>
+          </a>
+          <p>
+            Discover incredible places, heritage, and natural beauty across India.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#states">States</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links footer-links--two-col" id="footer-category-links"></ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Follow Us</h3>
+          <div class="social-list" aria-label="Social media links">
+            <button type="button" class="social-btn" data-social="Instagram" aria-label="Instagram placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </button>
+            <button type="button" class="social-btn" data-social="YouTube" aria-label="YouTube placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </button>
+            <button type="button" class="social-btn" data-social="X / Twitter" aria-label="X placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l11.733 16h4.267l-11.733 -16z"></path>
+                <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path>
+              </svg>
+            </button>
+            <button type="button" class="social-btn" data-social="Facebook" aria-label="Facebook placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Explore India. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Destination details popup -->
+  <div class="modal" id="destination-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__dialog" id="modal-dialog" tabindex="-1">
+      <button type="button" class="modal__close" id="modal-close-btn" aria-label="Close destination details">&times;</button>
+
+      <div class="modal__hero">
+        <img id="modal-image" src="assets/images/placeholder-india.svg" alt="" referrerpolicy="no-referrer">
+      </div>
+
+      <div class="modal__body">
+        <div class="modal__header">
+          <div class="modal__badges" id="modal-badges"></div>
+          <h2 class="modal__title" id="modal-title"></h2>
+          <p class="modal__subtitle" id="modal-location"></p>
+        </div>
+
+        <div class="modal__quick-grid" id="modal-quick-grid"></div>
+
+        <div class="modal__section">
+          <h3>Overview</h3>
+          <p id="modal-description"></p>
+        </div>
+
+        <div class="modal__section">
+          <h3>Historical &amp; Cultural Significance</h3>
+          <p id="modal-significance"></p>
+        </div>
+
+        <div class="modal__two-col">
+          <div class="modal__box">
+            <h3>Nearby Attractions</h3>
+            <div class="chip-list" id="modal-attractions"></div>
+          </div>
+          <div class="modal__box">
+            <h3>Famous Local Food</h3>
+            <div class="chip-list" id="modal-food"></div>
+          </div>
+        </div>
+
+        <div class="modal__box">
+          <h3>Interesting Facts</h3>
+          <ul class="facts-list" id="modal-facts"></ul>
+        </div>
+
+        <div class="modal__footer">
+          <a
+            href="#"
+            id="modal-maps-link"
+            class="btn btn--primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Open in Google Maps</a>
+          <button type="button" class="btn btn--outline" id="modal-done-btn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery lightbox -->
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <span class="lightbox__counter" id="lightbox-counter">1 / 16</span>
+    <button type="button" class="lightbox__close" id="lightbox-close-btn" aria-label="Close photo viewer">&times;</button>
+
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev-btn" aria-label="Previous photograph">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+
+    <div class="lightbox__stage">
+      <div class="lightbox__img-wrap">
+        <img id="lightbox-img" class="lightbox__img" src="assets/images/placeholder-india.svg" alt="" referrerpolicy="no-referrer">
+      </div>
+      <div class="lightbox__caption">
+        <div class="lightbox__meta" id="lightbox-meta"></div>
+        <h3 class="lightbox__title" id="lightbox-title"></h3>
+        <p class="lightbox__desc" id="lightbox-desc"></p>
+      </div>
+    </div>
+
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next-btn" aria-label="Next photograph">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/destinations.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

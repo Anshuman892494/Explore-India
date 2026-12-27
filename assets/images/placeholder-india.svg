@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Destination image unavailable">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7F0EC"/>
+      <stop offset="65%" stop-color="#F2EFE9"/>
+      <stop offset="100%" stop-color="#FDF1E6"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F29B44"/>
+      <stop offset="100%" stop-color="#D96F17"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="400" cy="215" r="56" fill="url(#sun)" opacity="0.22"/>
+  <circle cx="400" cy="215" r="36" fill="url(#sun)" opacity="0.38"/>
+  <!-- Mountains -->
+  <path d="M0 365 L145 255 L260 330 L395 230 L535 320 L655 245 L800 340 L800 500 L0 500 Z" fill="#0E4D3A" opacity="0.16"/>
+  <path d="M0 405 L195 305 L335 375 L485 290 L635 365 L800 310 L800 500 L0 500 Z" fill="#0E4D3A" opacity="0.26"/>
+  <!-- Arch -->
+  <path d="M350 405 L350 325 Q350 282 400 264 Q450 282 450 325 L450 405 Z" fill="#0E4D3A" opacity="0.82"/>
+  <path d="M368 405 L368 333 Q368 300 400 286 Q432 300 432 333 L432 405 Z" fill="#FAF9F6" opacity="0.92"/>
+  <rect x="0" y="405" width="800" height="95" fill="#0E4D3A" opacity="0.9"/>
+  <text x="400" y="448" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="1.5" fill="#FFFFFF">EXPLORE INDIA</text>
+  <text x="400" y="474" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" letter-spacing="0.4" fill="#F6D5B4">Photograph preview unavailable — connect online to load</text>
+</svg>
