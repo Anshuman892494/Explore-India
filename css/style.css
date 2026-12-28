@@ -73,6 +73,12 @@ img {
   height: auto;
 }
 
+img {
+  display: flex;
+  max-width: 80%;
+  height: 80%;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -1914,6 +1920,7 @@ ol {
 
 /* Responsive */
 @media (max-width: 1024px) {
+
   .popular-grid,
   .destinations-grid,
   .experiences-grid,
@@ -2020,6 +2027,7 @@ ol {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
